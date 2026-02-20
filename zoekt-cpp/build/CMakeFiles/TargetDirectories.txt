@@ -1,0 +1,3 @@
+/Users/jayanthsadhasivan/Desktop/zoekt-cpp/build/CMakeFiles/zoekt_cpp.dir
+/Users/jayanthsadhasivan/Desktop/zoekt-cpp/build/CMakeFiles/edit_cache.dir
+/Users/jayanthsadhasivan/Desktop/zoekt-cpp/build/CMakeFiles/rebuild_cache.dir
